@@ -17,7 +17,8 @@ CV-Project/
 │   ├── custom_cnn_math.pth          # Saved Custom CNN weights (99.17% Test Acc, 0.46 MB)
 │   └── mobilenetv2_math.pth         # Saved MobileNetV2 weights (99.34% Test Acc, 9.21 MB)
 ├── reports/
-│   ├── comparison_report.md         # Phase 3 full 6-metric comparison report & analysis
+│   ├── Comparison_Report.pdf        # Print-ready 2-page PDF comparison report (Phase 3)
+│   ├── comparison_report.md         # Markdown comparison report & analysis
 │   ├── training_curves.png          # Accuracy & Loss curves for both models
 │   └── confusion_matrices.png       # Unseen Test Confusion Matrices (14 classes)
 └── data/
@@ -48,7 +49,7 @@ Both models were evaluated on the exact same unseen test split and deployed insi
 | **MobileNetV2 (Transfer Learning)** | **99.34** | **99.35** | **0.0214** | 652.0 | 9.21 | 2.984 |
 
 - **Real Unseen Demo Performance (`data/unseen_equations/`):** **5 / 5 (100%)** exact equation & result match on both models (`١+٤=٥`, `٧+٨=١٥`, `٥+١=٦`, `٦+١=٧`, `٣+٥=٨`).
-- **Full analysis:** See [reports/comparison_report.md](reports/comparison_report.md).
+- **Full Report:** Download the formatted 2-page PDF report at [reports/Comparison_Report.pdf](reports/Comparison_Report.pdf) (or read [reports/comparison_report.md](reports/comparison_report.md)).
 
 ![Training and Validation Curves](reports/training_curves.png)
 
